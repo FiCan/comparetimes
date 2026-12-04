@@ -327,7 +327,8 @@ try{const s=JSON.parse(localStorage.getItem('ctc3')||'null');const h=s&&byCid(s.
 if(st.home==null){
   st.home=guessHome();
   const h=C[st.home];
-  st.others=['London','New York City'].map(n=>byName(n)).filter(c=>c&&c.id!==h.id).map(c=>c.id);
+  // first visit: always show two other cities; Sydney fills in when the visitor's own city is London or New York
+  st.others=['London','New York City','Sydney'].map(n=>byName(n)).filter(c=>c&&c.id!==h.id).slice(0,2).map(c=>c.id);
 }
 function save(){try{localStorage.setItem('ctc3',JSON.stringify({home:C[st.home].cid,others:st.others.map(i=>C[i].cid),cols:st.others.map(colOf)}));localStorage.removeItem('ctc2')}catch(e){}}
 
