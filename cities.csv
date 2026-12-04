@@ -1,0 +1,604 @@
+﻿id,city,region,country,timezone,latitude,longitude
+1,Shanghai,,China,Asia/Shanghai,31.222,121.458
+2,Chongqing,,China,Asia/Shanghai,29.56,106.558
+3,Chengdu,Sichuan,China,Asia/Shanghai,30.667,104.067
+4,Beijing,,China,Asia/Shanghai,39.907,116.397
+5,Guangzhou,Guangdong,China,Asia/Shanghai,23.117,113.25
+6,Shenzhen,Guangdong,China,Asia/Shanghai,22.546,114.068
+7,Kinshasa,,Democratic Republic of the Congo,Africa/Kinshasa,-4.328,15.314
+8,Istanbul,,Turkey,Europe/Istanbul,41.014,28.95
+9,Lagos,,Nigeria,Africa/Lagos,6.454,3.395
+10,Ho Chi Minh City,Ho Chi Minh City (HCMC),Vietnam,Asia/Ho_Chi_Minh,10.823,106.63
+11,Tianjin,,China,Asia/Shanghai,39.142,117.177
+12,Wuhan,Hubei,China,Asia/Shanghai,30.583,114.267
+13,Lahore,Punjab,Pakistan,Asia/Karachi,31.558,74.351
+14,Xi’an,Shaanxi,China,Asia/Shanghai,34.258,108.929
+15,Mumbai,Maharashtra,India,Asia/Kolkata,19.073,72.883
+16,São Paulo,,Brazil,America/Sao_Paulo,-23.547,-46.636
+17,Mexico City,,Mexico,America/Mexico_City,19.428,-99.128
+18,Hangzhou,Zhejiang,China,Asia/Shanghai,30.294,120.161
+19,Karachi,Sindh,Pakistan,Asia/Karachi,24.861,67.01
+20,Delhi,,India,Asia/Kolkata,28.652,77.231
+21,Moscow,,Russia,Europe/Moscow,55.752,37.618
+22,Dhaka,Dhaka Division,Bangladesh,Asia/Dhaka,23.71,90.407
+23,Seoul,,South Korea,Asia/Seoul,37.566,126.978
+24,Harbin,Heilongjiang,China,Asia/Shanghai,45.75,126.65
+25,Tokyo,,Japan,Asia/Tokyo,35.69,139.692
+26,Dongguan,Guangdong,China,Asia/Shanghai,23.018,113.749
+27,Cairo,,Egypt,Africa/Cairo,30.063,31.25
+28,Hefei,Anhui,China,Asia/Shanghai,31.864,117.281
+29,Johannesburg,Gauteng,South Africa,Africa/Johannesburg,-26.202,28.044
+30,Nanjing,Jiangsu,China,Asia/Shanghai,32.062,118.778
+31,Shenyang,Liaoning,China,Asia/Shanghai,41.792,123.433
+32,Foshan,Guangdong,China,Asia/Shanghai,23.027,113.131
+33,London,England,United Kingdom,Europe/London,51.509,-0.126
+34,New York City,New York,United States,America/New_York,40.714,-74.006
+35,Jakarta,,Indonesia,Asia/Jakarta,-6.215,106.845
+36,Bengaluru,Karnataka,India,Asia/Kolkata,12.972,77.594
+37,Jinan,Shandong,China,Asia/Shanghai,36.668,116.997
+38,Hanoi,,Vietnam,Asia/Bangkok,21.024,105.841
+39,Taipei,Taiwan,Taiwan,Asia/Taipei,25.053,121.526
+40,Lima,Lima Province,Peru,America/Lima,-12.043,-77.028
+41,Bogotá,Bogota D.C.,Colombia,America/Bogota,4.61,-74.082
+42,Dalian,Liaoning,China,Asia/Shanghai,38.912,121.602
+43,Hong Kong,,Hong Kong,Asia/Hong_Kong,22.278,114.175
+44,Baghdad,,Iraq,Asia/Baghdad,33.341,44.401
+45,Qingdao,Shandong,China,Asia/Shanghai,36.065,120.38
+46,Tehran,,Iran,Asia/Tehran,35.694,51.422
+47,Hyderabad,Telangana,India,Asia/Kolkata,17.384,78.456
+48,Rio de Janeiro,,Brazil,America/Sao_Paulo,-22.906,-43.182
+49,Suzhou,Jiangsu,China,Asia/Shanghai,31.304,120.595
+50,Zhengzhou,Henan,China,Asia/Shanghai,34.758,113.649
+51,Ahmedabad,Gujarat,India,Asia/Kolkata,23.026,72.587
+52,Abidjan,Abidjan Autonomous District,Ivory Coast,Africa/Abidjan,5.354,-4.002
+53,Nanning,Guangxi,China,Asia/Shanghai,22.817,108.317
+54,Kunming,Yunnan,China,Asia/Shanghai,25.039,102.718
+55,Shijiazhuang,Hebei,China,Asia/Shanghai,38.041,114.479
+56,Changchun,Jilin,China,Asia/Shanghai,43.88,125.323
+57,Sydney,New South Wales,Australia,Australia/Sydney,-33.868,151.207
+58,Singapore,,Singapore,Asia/Singapore,1.29,103.85
+59,Melbourne,Victoria,Australia,Australia/Melbourne,-37.814,144.963
+60,Dar es Salaam,Dar es Salaam Region,Tanzania,Africa/Dar_es_Salaam,-6.823,39.27
+61,Saint Petersburg,St. Petersburg,Russia,Europe/Moscow,59.939,30.314
+62,Taiyuan,Shanxi,China,Asia/Shanghai,37.869,112.56
+63,Alexandria,,Egypt,Africa/Cairo,31.202,29.916
+64,Bangkok,,Thailand,Asia/Bangkok,13.754,100.501
+65,Kano,Kano State,Nigeria,Africa/Lagos,12.0,8.517
+66,Santiago,Santiago Metropolitan,Chile,America/Santiago,-33.457,-70.648
+67,Cape Town,Western Cape,South Africa,Africa/Johannesburg,-33.926,18.423
+68,Peshawar,Khyber Pakhtunkhwa,Pakistan,Asia/Karachi,34.008,71.578
+69,Jeddah,Mecca Region,Saudi Arabia,Asia/Riyadh,21.49,39.186
+70,Chennai,Tamil Nadu,India,Asia/Kolkata,13.088,80.278
+71,Kolkata,West Bengal,India,Asia/Kolkata,22.563,88.363
+72,Xiamen,Fujian,China,Asia/Shanghai,24.48,118.082
+73,Surat,Gujarat,India,Asia/Kolkata,21.196,72.83
+74,Guiyang,Guizhou,China,Asia/Shanghai,26.583,106.717
+75,Yangon,,Myanmar,Asia/Yangon,16.805,96.156
+76,Kabul,,Afghanistan,Asia/Kabul,34.528,69.172
+77,Nairobi,Nairobi County,Kenya,Africa/Nairobi,-1.283,36.817
+78,Wuxi,Jiangsu,China,Asia/Shanghai,31.569,120.289
+79,Giza,,Egypt,Africa/Cairo,30.009,31.209
+80,Lanzhou,Gansu,China,Asia/Shanghai,36.057,103.84
+81,Bamako,,Mali,Africa/Bamako,12.609,-7.975
+82,Riyadh,Riyadh Region,Saudi Arabia,Asia/Riyadh,24.688,46.722
+83,Fuzhou,Fujian,China,Asia/Shanghai,26.061,119.306
+84,Ürümqi,Xinjiang,China,Asia/Urumqi,43.801,87.6
+85,New Taipei City,Taipei,Taiwan,Asia/Taipei,25.062,121.457
+86,Chattogram,Chittagong,Bangladesh,Asia/Dhaka,22.338,91.832
+87,Addis Ababa,,Ethiopia,Africa/Addis_Ababa,9.025,38.747
+88,Los Angeles,California,United States,America/Los_Angeles,34.052,-118.244
+89,Faisalabad,Punjab,Pakistan,Asia/Karachi,31.416,73.09
+90,Dubai,,United Arab Emirates,Asia/Dubai,25.077,55.309
+91,Yokohama,Kanagawa,Japan,Asia/Tokyo,35.433,139.65
+92,Ningbo,Zhejiang,China,Asia/Shanghai,29.878,121.549
+93,Casablanca,Casablanca-Settat,Morocco,Africa/Casablanca,33.588,-7.611
+94,Ibadan,Oyo State,Nigeria,Africa/Lagos,7.378,3.906
+95,Ankara,,Turkey,Europe/Istanbul,39.92,32.854
+96,Hohhot,Inner Mongolia,China,Asia/Shanghai,40.811,111.652
+97,Berlin,State of Berlin,Germany,Europe/Berlin,52.524,13.411
+98,Rawalpindi,Punjab,Pakistan,Asia/Karachi,33.597,73.048
+99,Durban,KwaZulu-Natal,South Africa,Africa/Johannesburg,-29.858,31.029
+100,Busan,,South Korea,Asia/Seoul,35.102,129.03
+101,Madrid,,Spain,Europe/Madrid,40.416,-3.703
+102,Pyongyang,,North Korea,Asia/Pyongyang,39.034,125.754
+103,Pune,Maharashtra,India,Asia/Kolkata,18.52,73.855
+104,Bursa,Bursa Province,Turkey,Europe/Istanbul,40.196,29.06
+105,Changsha,Hunan,China,Asia/Shanghai,28.199,112.971
+106,Quezon City,National Capital Region,Philippines,Asia/Manila,14.649,121.051
+107,Jaipur,Rajasthan,India,Asia/Kolkata,26.92,75.788
+108,Surabaya,East Java,Indonesia,Asia/Jakarta,-7.249,112.751
+109,Incheon,,South Korea,Asia/Seoul,37.456,126.705
+110,Haikou,Hainan,China,Asia/Shanghai,20.034,110.347
+111,Caracas,Distrito Federal,Venezuela,America/Caracas,10.488,-66.879
+112,Kyiv,Kyiv City,Ukraine,Europe/Kyiv,50.455,30.524
+113,İzmir,İzmir Province,Turkey,Europe/Istanbul,38.413,27.138
+114,Buenos Aires,Buenos Aires F.D.,Argentina,America/Argentina/Buenos_Aires,-34.613,-58.377
+115,Yinchuan,Ningxia,China,Asia/Shanghai,38.468,106.273
+116,Taichung,Taiwan,Taiwan,Asia/Taipei,24.147,120.684
+117,Kanpur,Uttar Pradesh,India,Asia/Kolkata,26.465,80.35
+118,Toronto,Ontario,Canada,America/Toronto,43.653,-79.384
+119,Quito,Pichincha,Ecuador,America/Guayaquil,-0.23,-78.525
+120,Brisbane,Queensland,Australia,Australia/Brisbane,-27.468,153.028
+121,Luanda,,Angola,Africa/Luanda,-8.837,13.234
+122,Osaka,,Japan,Asia/Tokyo,34.694,135.501
+123,Kaohsiung,Takao,Taiwan,Asia/Taipei,22.616,120.313
+124,Guayaquil,Guayas,Ecuador,America/Guayaquil,-2.196,-79.886
+125,Belo Horizonte,Minas Gerais,Brazil,America/Sao_Paulo,-19.921,-43.938
+126,Salvador,Bahia,Brazil,America/Bahia,-12.976,-38.491
+127,Abuja,FCT,Nigeria,Africa/Lagos,9.058,7.495
+128,Chicago,Illinois,United States,America/Chicago,41.85,-87.65
+129,Dakar,,Senegal,Africa/Dakar,14.694,-17.444
+130,Haiphong,Hai Phong,Vietnam,Asia/Bangkok,20.865,106.683
+131,Mogadishu,Banaadir,Somalia,Africa/Mogadishu,2.037,45.344
+132,Kumasi,Ashanti,Ghana,Africa/Accra,6.688,-1.624
+133,Bandung,West Java,Indonesia,Asia/Jakarta,-6.922,107.607
+134,Gujranwala,Punjab,Pakistan,Asia/Karachi,32.156,74.187
+135,Medan,North Sumatra,Indonesia,Asia/Jakarta,3.583,98.667
+136,Lucknow,Uttar Pradesh,India,Asia/Kolkata,26.839,80.923
+137,Xining,Qinghai,China,Asia/Shanghai,36.626,101.757
+138,Ouagadougou,Centre,Burkina Faso,Africa/Ouagadougou,12.366,-1.534
+139,Nagpur,Maharashtra,India,Asia/Kolkata,21.146,79.085
+140,Fortaleza,Ceará,Brazil,America/Fortaleza,-3.717,-38.543
+141,Cali,Valle del Cauca Department,Colombia,America/Bogota,3.431,-76.52
+142,Perth,Western Australia,Australia,Australia/Perth,-31.952,115.861
+143,Daegu,,South Korea,Asia/Seoul,35.871,128.601
+144,Algiers,,Algeria,Africa/Algiers,36.732,3.087
+145,Nanchang,Jiangxi,China,Asia/Shanghai,28.684,115.853
+146,Baku,Baki,Azerbaijan,Asia/Baku,40.378,49.892
+147,Nagoya,Aichi,Japan,Asia/Tokyo,35.181,136.906
+148,Rome,Lazio,Italy,Europe/Rome,41.892,12.511
+149,Houston,Texas,United States,America/Chicago,29.763,-95.363
+150,Mashhad,Razavi Khorasan,Iran,Asia/Tehran,36.298,59.606
+151,Gaziantep,,Turkey,Europe/Istanbul,37.059,37.383
+152,Lubumbashi,Haut-Katanga,Democratic Republic of the Congo,Africa/Lubumbashi,-11.661,27.479
+153,Manaus,Amazonas,Brazil,America/Manaus,-3.102,-60.025
+154,Lusaka,Lusaka Province,Zambia,Africa/Lusaka,-15.407,28.287
+155,Brasília,Federal District,Brazil,America/Sao_Paulo,-15.78,-47.93
+156,Zhuhai,Guangdong,China,Asia/Shanghai,22.277,113.568
+157,Santo Domingo,Nacional,Dominican Republic,America/Santo_Domingo,18.472,-69.892
+158,Lomé,Maritime,Togo,Africa/Lome,6.129,1.222
+159,Multan,Punjab,Pakistan,Asia/Karachi,30.197,71.478
+160,Havana,,Cuba,America/Havana,23.133,-82.383
+161,Paris,Île-de-France,France,Europe/Paris,48.853,2.349
+162,Coimbatore,Tamil Nadu,India,Asia/Kolkata,11.006,76.966
+163,Port Harcourt,Rivers State,Nigeria,Africa/Lagos,4.777,7.013
+164,Pretoria,Gauteng,South Africa,Africa/Johannesburg,-25.745,28.188
+165,Córdoba,Cordoba,Argentina,America/Argentina/Cordoba,-31.406,-64.189
+166,Mbuji-Mayi,East Kasai,Democratic Republic of the Congo,Africa/Lubumbashi,-6.136,23.59
+167,Aleppo,,Syria,Asia/Damascus,36.201,37.161
+168,La Paz,La Paz Department,Bolivia,America/La_Paz,-16.5,-68.15
+169,Medellín,Antioquia,Colombia,America/Bogota,6.245,-75.572
+170,Indore,Madhya Pradesh,India,Asia/Kolkata,22.718,75.833
+171,Brazzaville,,Republic of the Congo,Africa/Brazzaville,-4.266,15.283
+172,Tashkent,,Uzbekistan,Asia/Tashkent,41.265,69.216
+173,Almaty,,Kazakhstan,Asia/Almaty,43.252,76.912
+174,Khartoum,,Sudan,Africa/Khartoum,15.552,32.532
+175,Hamburg,,Germany,Europe/Berlin,53.551,9.993
+176,Sapporo,Hokkaido,Japan,Asia/Tokyo,43.067,141.35
+177,Accra,Greater Accra,Ghana,Africa/Accra,5.556,-0.197
+178,Curitiba,Paraná,Brazil,America/Sao_Paulo,-25.428,-49.273
+179,Sanaa,Amanat Alasimah,Yemen,Asia/Aden,15.355,44.206
+180,Conakry,,Guinea,Africa/Conakry,9.538,-13.677
+181,Tijuana,Baja California,Mexico,America/Tijuana,32.503,-117.004
+182,Beirut,,Lebanon,Asia/Beirut,33.893,35.502
+183,Bucharest,,Romania,Europe/Bucharest,44.432,26.106
+184,Kakamega,Kakamega County,Kenya,Africa/Nairobi,0.284,34.752
+185,Kaduna,Kaduna State,Nigeria,Africa/Lagos,10.526,7.439
+186,Davao,Davao Region,Philippines,Asia/Manila,7.073,125.613
+187,Diyarbakır,Diyarbakır Province,Turkey,Europe/Istanbul,37.914,40.217
+188,Santa Cruz de la Sierra,Santa Cruz Department,Bolivia,America/La_Paz,-17.786,-63.181
+189,Adana,,Turkey,Europe/Istanbul,36.986,35.325
+190,Abu Dhabi,,United Arab Emirates,Asia/Dubai,24.451,54.397
+191,Palembang,South Sumatra,Indonesia,Asia/Jakarta,-2.917,104.746
+192,Sharjah,,United Arab Emirates,Asia/Dubai,25.334,55.412
+193,Bhopal,Madhya Pradesh,India,Asia/Kolkata,23.255,77.403
+194,Benin City,Edo State,Nigeria,Africa/Lagos,6.338,5.626
+195,Montréal,Quebec,Canada,America/Toronto,45.509,-73.588
+196,Maracaibo,Zulia,Venezuela,America/Caracas,10.642,-71.611
+197,Minsk,Minsk City,Belarus,Europe/Minsk,53.9,27.567
+198,Budapest,,Hungary,Europe/Budapest,47.498,19.04
+199,Warsaw,Mazovia,Poland,Europe/Warsaw,52.23,21.012
+200,Semarang,Central Java,Indonesia,Asia/Jakarta,-6.993,110.421
+201,Puebla,,Mexico,America/Mexico_City,19.048,-98.207
+202,Vienna,,Austria,Europe/Vienna,48.208,16.372
+203,Barcelona,Catalonia,Spain,Europe/Madrid,41.389,2.159
+204,Patna,Bihar,India,Asia/Kolkata,25.594,85.136
+205,Mosul,Nineveh,Iraq,Asia/Baghdad,36.335,43.119
+206,Kampala,Central Region,Uganda,Africa/Kampala,0.316,32.582
+207,Rabat,Rabat-Salé-Kénitra,Morocco,Africa/Casablanca,34.013,-6.833
+208,Recife,Pernambuco,Brazil,America/Recife,-8.054,-34.881
+209,Phoenix,Arizona,United States,America/Phoenix,33.448,-112.074
+210,Valencia,Carabobo,Venezuela,America/Caracas,10.162,-68.0
+211,Ludhiana,Punjab,India,Asia/Kolkata,30.912,75.854
+212,Novosibirsk,Novosibirsk Oblast,Russia,Asia/Novosibirsk,55.023,82.932
+213,Erbil,,Iraq,Asia/Baghdad,36.191,44.009
+214,Fukuoka,,Japan,Asia/Tokyo,33.6,130.417
+215,Kisangani,Tshopo,Democratic Republic of the Congo,Africa/Lubumbashi,0.515,25.191
+216,Manila,National Capital Region,Philippines,Asia/Manila,14.604,120.982
+217,Santiago de Querétaro,Querétaro,Mexico,America/Mexico_City,20.588,-100.388
+218,León de los Aldama,Guanajuato,Mexico,America/Mexico_City,21.122,-101.683
+219,Makkah,Mecca Region,Saudi Arabia,Asia/Riyadh,21.427,39.826
+220,Philadelphia,Pennsylvania,United States,America/New_York,39.952,-75.164
+221,Phnom Penh,,Cambodia,Asia/Phnom_Penh,11.562,104.916
+222,Damascus,Damascus Governorate,Syria,Asia/Damascus,33.51,36.291
+223,Quetta,Balochistan,Pakistan,Asia/Karachi,30.184,67.001
+224,Onitsha,Anambra,Nigeria,Africa/Lagos,6.15,6.786
+225,Auckland,,New Zealand,Pacific/Auckland,-36.849,174.763
+226,Isfahan,,Iran,Asia/Tehran,32.652,51.675
+227,Astana,,Kazakhstan,Asia/Almaty,51.18,71.446
+228,Harare,,Zimbabwe,Africa/Harare,-17.828,31.053
+229,Monrovia,Montserrado County,Liberia,Africa/Monrovia,6.301,-10.797
+230,Goiânia,Goiás,Brazil,America/Sao_Paulo,-16.679,-49.254
+231,Kobe,Hyōgo,Japan,Asia/Tokyo,34.691,135.183
+232,Stockholm,,Sweden,Europe/Stockholm,59.329,18.069
+233,Ciudad Juárez,Chihuahua,Mexico,America/Ciudad_Juarez,31.72,-106.461
+234,Cần Thơ,Can Tho City,Vietnam,Asia/Ho_Chi_Minh,10.037,105.788
+235,Munich,Bavaria,Germany,Europe/Berlin,48.137,11.575
+236,Khulna,Khulna Division,Bangladesh,Asia/Dhaka,22.81,89.564
+237,Belém,Pará,Brazil,America/Belem,-1.456,-48.504
+238,Yekaterinburg,Sverdlovsk Oblast,Russia,Asia/Yekaterinburg,56.857,60.615
+239,Porto Alegre,Rio Grande do Sul,Brazil,America/Sao_Paulo,-30.033,-51.23
+240,Asunción,Asuncion,Paraguay,America/Asuncion,-25.286,-57.647
+241,Makassar,South Sulawesi,Indonesia,Asia/Makassar,-5.149,119.432
+242,Adelaide,South Australia,Australia,Australia/Adelaide,-34.929,138.599
+243,Kyoto,,Japan,Asia/Tokyo,35.021,135.754
+244,Kuala Lumpur,,Malaysia,Asia/Kuala_Lumpur,3.141,101.687
+245,Kayseri,,Turkey,Europe/Istanbul,38.732,35.485
+246,Karaj,Alborz Province,Iran,Asia/Tehran,35.833,50.992
+247,Kathmandu,Bagmati Province,Nepal,Asia/Kathmandu,27.702,85.321
+248,Daejeon,,South Korea,Asia/Seoul,36.35,127.385
+249,Konya,,Turkey,Europe/Istanbul,37.871,32.485
+250,Tabriz,East Azerbaijan,Iran,Asia/Tehran,38.08,46.292
+251,Kharkiv,,Ukraine,Europe/Kyiv,49.982,36.255
+252,Faridabad,Haryana,India,Asia/Kolkata,28.411,77.313
+253,San Diego,California,United States,America/Los_Angeles,32.716,-117.165
+254,Gwangju,,South Korea,Asia/Seoul,35.155,126.916
+255,Guadalajara,Jalisco,Mexico,America/Mexico_City,20.677,-103.347
+256,Huế,Thừa Thiên Huế Province,Vietnam,Asia/Bangkok,16.462,107.595
+257,Milan,Lombardy,Italy,Europe/Rome,45.464,9.19
+258,N'Djamena,N’Djaména,Chad,Africa/Ndjamena,12.107,15.044
+259,Antananarivo,Analamanga,Madagascar,Indian/Antananarivo,-18.914,47.536
+260,Jamshedpur,Jharkhand,India,Asia/Kolkata,22.803,86.185
+261,Douala,Littoral,Cameroon,Africa/Douala,4.048,9.704
+262,Antalya,,Turkey,Europe/Istanbul,36.908,30.696
+263,Tbilisi,,Georgia,Asia/Tbilisi,41.691,44.834
+264,Basrah,Basra,Iraq,Asia/Baghdad,30.509,47.78
+265,Dallas,Texas,United States,America/Chicago,32.783,-96.807
+266,Saitama,,Japan,Asia/Tokyo,35.908,139.657
+267,Niamey,,Niger,Africa/Niamey,13.514,2.11
+268,Calgary,Alberta,Canada,America/Edmonton,51.05,-114.085
+269,Tripoli,,Libya,Africa/Tripoli,32.887,13.187
+270,Madinah,Medina Region,Saudi Arabia,Asia/Riyadh,24.469,39.614
+271,Yaoundé,Centre,Cameroon,Africa/Douala,3.867,11.517
+272,Batam,Riau,Indonesia,Asia/Jakarta,1.149,104.025
+273,Da Nang,Da Nang City,Vietnam,Asia/Ho_Chi_Minh,16.068,108.221
+274,Amman,,Jordan,Asia/Amman,31.955,35.945
+275,Belgrade,Central Serbia,Serbia,Europe/Belgrade,44.804,20.465
+276,Biên Hòa,Dong Nai,Vietnam,Asia/Ho_Chi_Minh,10.945,106.824
+277,Kananga,Kasai-Central,Democratic Republic of the Congo,Africa/Lubumbashi,-5.896,22.417
+278,Montevideo,Montevideo Department,Uruguay,America/Montevideo,-34.903,-56.188
+279,Nizhniy Novgorod,Nizhny Novgorod Oblast,Russia,Europe/Moscow,56.329,44.002
+280,Maputo,Maputo City,Mozambique,Africa/Maputo,-25.966,32.583
+281,Dammam,Eastern Province,Saudi Arabia,Asia/Riyadh,26.434,50.103
+282,Shiraz,Fars,Iran,Asia/Tehran,29.61,52.531
+283,Kazan,Tatarstan Republic,Russia,Europe/Moscow,55.789,49.122
+284,Barquisimeto,Lara,Venezuela,America/Caracas,10.065,-69.357
+285,Port-au-Prince,Ouest,Haiti,America/Port-au-Prince,18.543,-72.339
+286,Suwon,Gyeonggi-do,South Korea,Asia/Seoul,37.278,127.032
+287,Callao,,Peru,America/Lima,-12.052,-77.135
+288,Karbala,,Iraq,Asia/Baghdad,32.616,44.025
+289,Mombasa,Mombasa County,Kenya,Africa/Nairobi,-4.055,39.664
+290,Mandalay,Mandalay Region,Myanmar,Asia/Yangon,21.975,96.084
+291,Srinagar,Jammu and Kashmir,India,Asia/Kolkata,34.086,74.806
+292,Barranquilla,Atlántico,Colombia,America/Bogota,10.969,-74.781
+293,Chelyabinsk,,Russia,Asia/Yekaterinburg,55.161,61.429
+294,Mérida,Yucatán,Mexico,America/Merida,20.967,-89.623
+295,Hiroshima,,Japan,Asia/Tokyo,34.4,132.45
+296,Santiago de los Caballeros,Santiago Province,Dominican Republic,America/Santo_Domingo,19.45,-70.691
+297,Shymkent,,Kazakhstan,Asia/Almaty,42.31,69.6
+298,Matola,Maputo Province,Mozambique,Africa/Maputo,-25.962,32.459
+299,Arequipa,,Peru,America/Lima,-16.399,-71.537
+300,Fes,Fes-Meknes,Morocco,Africa/Casablanca,34.033,-5.0
+301,Nouakchott,,Mauritania,Africa/Nouakchott,18.086,-15.979
+302,Omsk,Omsk Oblast,Russia,Asia/Omsk,54.992,73.369
+303,Pekanbaru,Riau,Indonesia,Asia/Jakarta,0.517,101.442
+304,Prague,,Czechia,Europe/Prague,50.088,14.421
+305,Samara,Samara Oblast,Russia,Europe/Samara,53.208,50.136
+306,Aba,Abia State,Nigeria,Africa/Lagos,5.107,7.367
+307,Birmingham,England,United Kingdom,Europe/London,52.481,-1.9
+308,Copenhagen,Capital Region,Denmark,Europe/Copenhagen,55.676,12.566
+309,Sofia,Sofia-Capital,Bulgaria,Europe/Sofia,42.698,23.324
+310,Yerevan,,Armenia,Asia/Yerevan,40.178,44.513
+311,Vijayawada,Andhra Pradesh,India,Asia/Kolkata,16.507,80.647
+312,Monterrey,Nuevo León,Mexico,America/Monterrey,25.684,-100.317
+313,Kigali,,Rwanda,Africa/Kigali,-1.95,30.059
+314,Rostov-on-Don,Rostov,Russia,Europe/Moscow,47.22,39.708
+315,Touba,Diourbel Region,Senegal,Africa/Dakar,14.862,-15.875
+316,Ufa,Bashkortostan Republic,Russia,Asia/Yekaterinburg,54.743,55.968
+317,Ranchi,Jharkhand,India,Asia/Kolkata,23.343,85.309
+318,Lilongwe,Central Region,Malawi,Africa/Blantyre,-13.967,33.787
+319,Maiduguri,Borno State,Nigeria,Africa/Lagos,11.847,13.157
+320,Mwanza,,Tanzania,Africa/Dar_es_Salaam,-2.517,32.9
+321,Ulsan,,South Korea,Asia/Seoul,35.539,129.312
+322,Sendai,Miyagi,Japan,Asia/Tokyo,38.267,140.867
+323,Krasnoyarsk,Krasnoyarsk Krai,Russia,Asia/Krasnoyarsk,56.037,92.931
+324,Bandar Lampung,Lampung,Indonesia,Asia/Jakarta,-5.429,105.261
+325,Oslo,,Norway,Europe/Oslo,59.913,10.746
+326,Ilorin,Kwara State,Nigeria,Africa/Lagos,8.497,4.542
+327,Aden,,Yemen,Asia/Aden,12.78,45.039
+328,Trujillo,La Libertad,Peru,America/Lima,-8.116,-79.03
+329,Gqeberha,Eastern Cape,South Africa,Africa/Johannesburg,-33.961,25.615
+330,Voronezh,Voronezh Oblast,Russia,Europe/Moscow,51.668,39.192
+331,Sokoto,,Nigeria,Africa/Lagos,13.063,5.243
+332,Jos,Plateau State,Nigeria,Africa/Lagos,9.928,8.892
+333,Tangier,Tanger-Tetouan-Al Hoceima,Morocco,Africa/Casablanca,35.767,-5.8
+334,Mexicali,Baja California,Mexico,America/Tijuana,32.628,-115.454
+335,Pointe-Noire,,Republic of the Congo,Africa/Brazzaville,-4.776,11.864
+336,Maceió,Alagoas,Brazil,America/Maceio,-9.666,-35.735
+337,Rangpur,Rangpur Division,Bangladesh,Asia/Dhaka,25.747,89.252
+338,Kirkuk,,Iraq,Asia/Baghdad,35.468,44.392
+339,Ashgabat,,Turkmenistan,Asia/Ashgabat,37.95,58.383
+340,Raipur,Chhattisgarh,India,Asia/Kolkata,21.233,81.633
+341,Changwon,Gyeongsangnam-do,South Korea,Asia/Seoul,35.228,128.681
+342,Cologne,North Rhine-Westphalia,Germany,Europe/Berlin,50.933,6.95
+343,Dublin,Leinster,Ireland,Europe/Dublin,53.333,-6.249
+344,Brussels,Brussels Capital,Belgium,Europe/Brussels,50.85,4.349
+345,Zamboanga,Zamboanga Peninsula,Philippines,Asia/Manila,6.91,122.074
+346,Ottawa,Ontario,Canada,America/Toronto,45.411,-75.698
+347,Volgograd,Volgograd Oblast,Russia,Europe/Volgograd,48.714,44.498
+348,Edmonton,Alberta,Canada,America/Edmonton,53.55,-113.469
+349,Jacksonville,Florida,United States,America/New_York,30.332,-81.656
+350,Guatemala City,Guatemala,Guatemala,America/Guatemala,14.641,-90.513
+351,Austin,Texas,United States,America/Chicago,30.267,-97.743
+352,Managua,Managua Department,Nicaragua,America/Managua,12.133,-86.25
+353,Jerusalem,,Israel,Asia/Jerusalem,31.769,35.216
+354,Kingston,,Jamaica,America/Jamaica,17.997,-76.794
+355,Nay Pyi Taw,,Myanmar,Asia/Yangon,19.745,96.13
+356,Columbus,Ohio,United States,America/New_York,39.961,-82.999
+357,Naples,Campania,Italy,Europe/Rome,40.852,14.268
+358,Bishkek,,Kyrgyzstan,Asia/Bishkek,42.87,74.59
+359,Cancún,Quintana Roo,Mexico,America/Cancun,21.174,-86.847
+360,Indianapolis,Indiana,United States,America/Indiana/Indianapolis,39.768,-86.158
+361,Marseille,Provence-Alpes-Côte d'Azur,France,Europe/Paris,43.297,5.381
+362,Rotterdam,South Holland,The Netherlands,Europe/Amsterdam,51.922,4.479
+363,Tegucigalpa,Francisco Morazán Department,Honduras,America/Tegucigalpa,14.082,-87.207
+364,Libreville,Estuaire,Gabon,Africa/Libreville,0.392,9.454
+365,Ulaanbaatar,Ulaanbaatar,Mongolia,Asia/Ulaanbaatar,47.908,106.883
+366,Vientiane,Vientiane Prefecture,Laos,Asia/Vientiane,17.967,102.6
+367,San Francisco,California,United States,America/Los_Angeles,37.775,-122.419
+368,Valencia,,Spain,Europe/Madrid,39.474,-0.38
+369,Kraków,Lesser Poland,Poland,Europe/Warsaw,50.061,19.937
+370,Bangui,,Central African Republic,Africa/Bangui,4.361,18.555
+371,Freetown,Western Area,Sierra Leone,Africa/Freetown,8.487,-13.236
+372,Muscat,,Oman,Asia/Muscat,23.584,58.408
+373,Seattle,Washington,United States,America/Los_Angeles,47.606,-122.332
+374,Dodoma,,Tanzania,Africa/Dar_es_Salaam,-6.172,35.739
+375,Winnipeg,Manitoba,Canada,America/Winnipeg,49.884,-97.147
+376,Riga,,Latvia,Europe/Riga,56.946,24.106
+377,Amsterdam,North Holland,The Netherlands,Europe/Amsterdam,52.374,4.89
+378,Denver,Colorado,United States,America/Denver,39.739,-104.985
+379,Sarajevo,Federation of B&H,Bosnia and Herzegovina,Europe/Sarajevo,43.849,18.356
+380,Tunis,Tunis Governorate,Tunisia,Africa/Tunis,36.819,10.166
+381,"Washington, D.C.",District of Columbia,United States,America/New_York,38.895,-77.036
+382,Nashville,Tennessee,United States,America/Chicago,36.166,-86.784
+383,Seville,Andalusia,Spain,Europe/Madrid,37.383,-5.973
+384,Oklahoma City,Oklahoma,United States,America/Chicago,35.468,-97.516
+385,Dushanbe,,Tajikistan,Asia/Dushanbe,38.536,68.779
+386,Cotonou,Littoral,Benin,Africa/Porto-Novo,6.365,2.418
+387,Denpasar,Bali,Indonesia,Asia/Makassar,-8.65,115.217
+388,Athens,Attica,Greece,Europe/Athens,37.984,23.728
+389,Zagreb,,Croatia,Europe/Zagreb,45.814,15.978
+390,Vancouver,British Columbia,Canada,America/Vancouver,49.25,-123.119
+391,Helsinki,Uusimaa,Finland,Europe/Helsinki,60.17,24.935
+392,Boston,Massachusetts,United States,America/New_York,42.358,-71.06
+393,Portland,Oregon,United States,America/Los_Angeles,45.523,-122.676
+394,Frankfurt,Hesse,Germany,Europe/Berlin,50.116,8.684
+395,Macau,,Macao,Asia/Macau,22.201,113.546
+396,Colombo,Western Province,Sri Lanka,Asia/Colombo,6.935,79.849
+397,Detroit,Michigan,United States,America/Detroit,42.331,-83.046
+398,Las Vegas,Nevada,United States,America/Los_Angeles,36.175,-115.137
+399,Gold Coast,Queensland,Australia,Australia/Brisbane,-28.0,153.431
+400,Chisinau,Chișinău Municipality,Moldova,Europe/Chisinau,47.009,28.859
+401,Djibouti,,Djibouti,Africa/Djibouti,11.589,43.145
+402,Glasgow,Scotland,United Kingdom,Europe/London,55.865,-4.258
+403,Islamabad,,Pakistan,Asia/Karachi,33.721,73.043
+404,Manchester,England,United Kingdom,Europe/London,53.481,-2.237
+405,Asmara,Maekel,Eritrea,Africa/Asmara,15.338,38.932
+406,Pristina,,Kosovo,Europe/Belgrade,42.673,21.167
+407,Vilnius,,Lithuania,Europe/Vilnius,54.689,25.28
+408,Québec City,Quebec,Canada,America/Toronto,46.812,-71.215
+409,Antwerp,Flanders,Belgium,Europe/Brussels,51.22,4.4
+410,San Salvador,San Salvador Department,El Salvador,America/El_Salvador,13.689,-89.187
+411,Sacramento,California,United States,America/Los_Angeles,38.582,-121.494
+412,Lyon,Auvergne-Rhône-Alpes,France,Europe/Paris,45.749,4.848
+413,Lisbon,,Portugal,Europe/Lisbon,38.725,-9.15
+414,Edinburgh,Scotland,United Kingdom,Europe/London,55.952,-3.196
+415,Atlanta,Georgia,United States,America/New_York,33.749,-84.388
+416,Miami,Florida,United States,America/New_York,25.774,-80.194
+417,Raleigh,North Carolina,United States,America/New_York,35.772,-78.639
+418,Skopje,Grad Skopje,North Macedonia,Europe/Skopje,41.996,21.431
+419,The Hague,South Holland,The Netherlands,Europe/Amsterdam,52.077,4.299
+420,Halifax,Nova Scotia,Canada,America/Halifax,44.643,-63.577
+421,Juba,Central Equatoria,South Sudan,Africa/Juba,4.852,31.582
+422,Bissau,,Guinea-Bissau,Africa/Bissau,11.864,-15.598
+423,Tel Aviv,,Israel,Asia/Jerusalem,32.081,34.781
+424,Bratislava,Bratislava Region,Slovakia,Europe/Bratislava,48.148,17.107
+425,Christchurch,Canterbury,New Zealand,Pacific/Auckland,-43.533,172.633
+426,Tirana,,Albania,Europe/Tirane,41.327,19.819
+427,San Juan,,Puerto Rico,America/Puerto_Rico,18.466,-66.106
+428,Gaza,Gaza Strip,Palestinian Territory,Asia/Gaza,31.502,34.467
+429,Panama City,Panamá,Panama,America/Panama,8.994,-79.52
+430,Tallinn,Harjumaa,Estonia,Europe/Tallinn,59.437,24.754
+431,Windhoek,Khomas Region,Namibia,Africa/Windhoek,-22.559,17.083
+432,Wellington,Wellington Region,New Zealand,Pacific/Auckland,-41.287,174.776
+433,Cardiff,Wales,United Kingdom,Europe/London,51.48,-3.18
+434,Canberra,Australian Capital Territory,Australia,Australia/Sydney,-35.283,149.128
+435,Florence,Tuscany,Italy,Europe/Rome,43.779,11.246
+436,New Orleans,Louisiana,United States,America/Chicago,29.955,-90.075
+437,Maseru,Maseru District,Lesotho,Africa/Maseru,-29.317,27.483
+438,Honolulu,Hawaii,United States,Pacific/Honolulu,21.307,-157.858
+439,Belfast,Northern Ireland,United Kingdom,Europe/London,54.597,-5.925
+440,Doha,Baladiyat ad Dawhah,Qatar,Asia/Qatar,25.285,51.531
+441,Nice,Provence-Alpes-Côte d'Azur,France,Europe/Paris,43.703,7.266
+442,San José,,Costa Rica,America/Costa_Rica,9.934,-84.085
+443,Orlando,Florida,United States,America/New_York,28.538,-81.379
+444,New Delhi,Delhi,India,Asia/Kolkata,28.621,77.215
+445,Saint Paul,Minnesota,United States,America/Chicago,44.944,-93.093
+446,Lincoln,Nebraska,United States,America/Chicago,40.8,-96.667
+447,Victoria,British Columbia,Canada,America/Vancouver,48.436,-123.352
+448,Anchorage,Alaska,United States,America/Anchorage,61.218,-149.9
+449,Port Moresby,National Capital,Papua New Guinea,Pacific/Port_Moresby,-9.477,147.151
+450,Madison,Wisconsin,United States,America/Chicago,43.073,-89.401
+451,Yamoussoukro,Lacs District,Ivory Coast,Africa/Abidjan,6.821,-5.277
+452,Ljubljana,,Slovenia,Europe/Ljubljana,46.051,14.505
+453,Porto-Novo,Ouémé,Benin,Africa/Porto-Novo,6.496,2.604
+454,Hobart,Tasmania,Australia,Australia/Hobart,-42.879,147.329
+455,Porto,,Portugal,Europe/Lisbon,41.148,-8.611
+456,Gaborone,,Botswana,Africa/Gaborone,-24.655,25.909
+457,Podgorica,,Montenegro,Europe/Podgorica,42.441,19.263
+458,Boise,Idaho,United States,America/Boise,43.614,-116.203
+459,Georgetown,Demerara-Mahaica,Guyana,America/Guyana,6.804,-58.155
+460,Nassau,New Providence,Bahamas,America/Nassau,25.058,-77.343
+461,Baton Rouge,Louisiana,United States,America/Chicago,30.443,-91.187
+462,Richmond,Virginia,United States,America/New_York,37.554,-77.46
+463,Regina,Saskatchewan,Canada,America/Regina,50.45,-104.618
+464,Sucre,Chuquisaca Department,Bolivia,America/La_Paz,-19.033,-65.263
+465,Paramaribo,Paramaribo District,Suriname,America/Paramaribo,5.866,-55.167
+466,Salt Lake City,Utah,United States,America/Denver,40.761,-111.891
+467,Des Moines,Iowa,United States,America/Chicago,41.601,-93.609
+468,Little Rock,Arkansas,United States,America/Chicago,34.746,-92.29
+469,Geneva,,Switzerland,Europe/Zurich,46.202,6.146
+470,Tallahassee,Florida,United States,America/New_York,30.438,-84.281
+471,Nicosia,,Cyprus,Asia/Nicosia,35.173,33.354
+472,Montgomery,Alabama,United States,America/Chicago,32.367,-86.3
+473,Providence,Rhode Island,United States,America/New_York,41.824,-71.413
+474,Salem,Oregon,United States,America/Los_Angeles,44.943,-123.035
+475,Port Louis,,Mauritius,Indian/Mauritius,-20.162,57.499
+476,Saint-Denis,Reunion,Reunion,Indian/Reunion,-20.882,55.45
+477,Jackson,Mississippi,United States,America/Chicago,32.299,-90.185
+478,Dili,Dili Municipality,Timor Leste,Asia/Dili,-8.559,125.574
+479,Manama,,Bahrain,Asia/Bahrain,26.228,50.586
+480,Columbia,South Carolina,United States,America/New_York,34.001,-81.035
+481,Darwin,Northern Territory,Australia,Australia/Darwin,-12.461,130.842
+482,Praia,,Cabo Verde,Atlantic/Cape_Verde,14.932,-23.513
+483,Chiang Mai,,Thailand,Asia/Bangkok,18.79,98.985
+484,Topeka,Kansas,United States,America/Chicago,39.048,-95.678
+485,Willemstad,,Curacao,America/Curacao,12.122,-68.886
+486,Bern,,Switzerland,Europe/Zurich,46.948,7.447
+487,Hartford,Connecticut,United States,America/New_York,41.764,-72.685
+488,Reykjavík,Capital Region,Iceland,Atlantic/Reykjavik,64.135,-21.895
+489,Springfield,Illinois,United States,America/Chicago,39.802,-89.644
+490,Lansing,Michigan,United States,America/Detroit,42.733,-84.556
+491,St. John's,Newfoundland and Labrador,Canada,America/St_Johns,47.565,-52.709
+492,Male,Kaafu Atoll,Maldives,Indian/Maldives,4.175,73.509
+493,Albany,New York,United States,America/New_York,42.653,-73.756
+494,Thimphu,Thimphu District,Bhutan,Asia/Thimphu,27.466,89.642
+495,Bridgetown,Saint Michael,Barbados,America/Barbados,13.107,-59.62
+496,Nouméa,South Province,New Caledonia,Pacific/Noumea,-22.274,166.449
+497,Fort-de-France,Martinique,Martinique,America/Martinique,14.604,-61.074
+498,Trenton,New Jersey,United States,America/New_York,40.217,-74.743
+499,Santa Fe,New Mexico,United States,America/Denver,35.687,-105.938
+500,Phuket,,Thailand,Asia/Bangkok,7.891,98.398
+501,Suva,Central,Fiji,Pacific/Fiji,-18.137,178.425
+502,Luxembourg,,Luxembourg,Europe/Luxembourg,49.61,6.133
+503,Mbabane,Hhohho Region,Eswatini,Africa/Mbabane,-26.317,31.133
+504,Bismarck,North Dakota,United States,America/Chicago,46.808,-100.784
+505,Moroni,Grande Comore,Comoros,Indian/Comoro,-11.702,43.255
+506,Cheyenne,Wyoming,United States,America/Denver,41.14,-104.82
+507,Gitega,,Burundi,Africa/Bujumbura,-3.427,29.925
+508,Bandar Seri Begawan,Brunei-Muara District,Brunei,Asia/Brunei,4.89,114.94
+509,Fredericton,New Brunswick,Canada,America/Moncton,45.945,-66.666
+510,Cayenne,Guyane,French Guiana,America/Cayenne,4.938,-52.335
+511,Kuwait City,Al Asimah,Kuwait,Asia/Kuwait,29.367,47.974
+512,Carson City,Nevada,United States,America/Los_Angeles,39.164,-119.767
+513,Honiara,,Solomon Islands,Pacific/Guadalcanal,-9.433,159.95
+514,Olympia,Washington,United States,America/Los_Angeles,47.045,-122.902
+515,Mamoudzou,,Mayotte,Indian/Mayotte,-12.782,45.229
+516,São Tomé,São Tomé Island,Sao Tome and Principe,Africa/Sao_Tome,0.338,6.73
+517,Saint John’s,Saint John Parish,Antigua and Barbuda,America/Antigua,17.121,-61.843
+518,Venice,Veneto,Italy,Europe/Rome,45.437,12.333
+519,Harrisburg,Pennsylvania,United States,America/New_York,40.274,-76.884
+520,Putrajaya,,Malaysia,Asia/Kuala_Lumpur,2.935,101.691
+521,Port of Spain,,Trinidad and Tobago,America/Port_of_Spain,10.667,-61.519
+522,Saipan,,Northern Mariana Islands,Pacific/Saipan,15.212,145.755
+523,Charleston,West Virginia,United States,America/New_York,38.35,-81.633
+524,Concord,New Hampshire,United States,America/New_York,43.208,-71.538
+525,Ramallah,West Bank,Palestinian Territory,Asia/Hebron,31.9,35.204
+526,Jefferson City,Missouri,United States,America/Chicago,38.577,-92.174
+527,Annapolis,Maryland,United States,America/New_York,38.979,-76.492
+528,Apia,Tuamasaga,Samoa,Pacific/Apia,-13.833,-171.767
+529,Tarawa,Gilbert Islands,Kiribati,Pacific/Tarawa,1.328,172.977
+530,Dover,Delaware,United States,America/New_York,39.158,-75.524
+531,Charlottetown,Prince Edward Island,Canada,America/Halifax,46.235,-63.126
+532,Banjul,,Gambia,Africa/Banjul,13.453,-16.578
+533,Port-Vila,Shefa,Vanuatu,Pacific/Efate,-17.736,168.314
+534,Monaco,Municipality of Monaco,Monaco,Europe/Monaco,43.737,7.421
+535,Helena,Montana,United States,America/Denver,46.593,-112.036
+536,Juneau,Alaska,United States,America/Juneau,58.302,-134.42
+537,Oranjestad,,Aruba,America/Aruba,12.524,-70.027
+538,George Town,,Cayman Islands,America/Cayman,19.287,-81.374
+539,Frankfort,Kentucky,United States,America/New_York,38.201,-84.873
+540,Whitehorse,Yukon,Canada,America/Whitehorse,60.716,-135.054
+541,Saint Helier,St Helier,Jersey,Europe/Jersey,49.188,-2.105
+542,Gibraltar,,Gibraltar,Europe/Gibraltar,36.145,-5.353
+543,Papeete,Îles du Vent,French Polynesia,Pacific/Tahiti,-17.535,-149.568
+544,Douglas,,Isle of Man,Europe/Isle_of_Man,54.15,-4.483
+545,Majuro,Majuro Atoll,Marshall Islands,Pacific/Majuro,7.09,171.38
+546,Kingstown,Saint George Parish,Saint Vincent and the Grenadines,America/St_Vincent,13.155,-61.227
+547,Victoria,La Rivière Anglaise,Seychelles,Indian/Mahe,-4.62,55.455
+548,Nuku‘alofa,Tongatapu,Tonga,Pacific/Tongatapu,-21.137,-175.201
+549,Andorra la Vella,,Andorra,Europe/Andorra,42.508,1.521
+550,Yellowknife,Northwest Territories,Canada,America/Edmonton,62.454,-114.372
+551,Castries,,Saint Lucia,America/St_Lucia,13.996,-61.006
+552,Charlotte Amalie,Saint Thomas Island,U.S. Virgin Islands,America/St_Thomas,18.342,-64.931
+553,Augusta,Maine,United States,America/New_York,44.311,-69.779
+554,Roseau,Saint George Parish,Dominica,America/Dominica,15.302,-61.388
+555,Saint Peter Port,St Peter Port,Guernsey,Europe/Guernsey,49.46,-2.535
+556,Nuuk,Sermersooq,Greenland,America/Nuuk,64.183,-51.722
+557,Pierre,South Dakota,United States,America/Chicago,44.368,-100.351
+558,Belmopan,Cayo District,Belize,America/Belize,17.254,-88.764
+559,Avarua,Rarotonga,Cook Islands,Pacific/Rarotonga,-21.207,-159.775
+560,Tórshavn,Streymoy,Faroe Islands,Atlantic/Faroe,62.01,-6.772
+561,Basseterre,Saint George Basseterre,Saint Kitts and Nevis,America/St_Kitts,17.296,-62.725
+562,Pago Pago,Eastern District,American Samoa,Pacific/Pago_Pago,-14.278,-170.702
+563,Basse-Terre,Guadeloupe,Guadeloupe,America/Guadeloupe,15.997,-61.732
+564,Mariehamn,,Aland Islands,Europe/Mariehamn,60.097,19.935
+565,Kralendijk,Bonaire,"Bonaire, Saint Eustatius and Saba",America/Kralendijk,12.15,-68.267
+566,Harewood,British Columbia,Canada,America/Vancouver,49.147,-123.947
+567,Road Town,,British Virgin Islands,America/Tortola,18.427,-64.621
+568,Montpelier,Vermont,United States,America/New_York,44.26,-72.576
+569,Saint George's,Saint George Parish,Grenada,America/Grenada,12.053,-61.752
+570,Iqaluit,Nunavut,Canada,America/Iqaluit,63.749,-68.522
+571,Palikir,Pohnpei State,Micronesia,Pacific/Pohnpei,6.925,158.161
+572,Valletta,,Malta,Europe/Malta,35.9,14.515
+573,Funafuti,,Tuvalu,Pacific/Funafuti,-8.524,179.194
+574,Saint-Pierre,,Saint Pierre and Miquelon,America/Miquelon,46.779,-56.177
+575,Gustavia,,Saint Barthelemy,America/St_Barthelemy,17.895,-62.851
+576,Marigot,,Saint Martin,America/Marigot,18.068,-63.083
+577,Vaduz,,Liechtenstein,Europe/Vaduz,47.142,9.522
+578,Lobamba,Hhohho Region,Eswatini,Africa/Mbabane,-26.467,31.2
+579,San Marino,,San Marino,Europe/San_Marino,43.937,12.446
+580,Cockburn Town,,Turks and Caicos Islands,America/Grand_Turk,21.461,-71.142
+581,Longyearbyen,Svalbard,Svalbard and Jan Mayen,Arctic/Longyearbyen,78.223,15.647
+582,Stanley,,Falkland Islands,Atlantic/Stanley,-51.694,-57.857
+583,The Valley,,Anguilla,America/Anguilla,18.217,-63.058
+584,Ciudad de la Paz,Djibloho,Equatorial Guinea,Africa/Malabo,1.593,10.824
+585,Philipsburg,,Sint Maarten,America/Lower_Princes,18.026,-63.046
+586,Flying Fish Cove,,Christmas Island,Indian/Christmas,-10.422,105.679
+587,Mata-Utu,Uvea,Wallis and Futuna,Pacific/Wallis,-13.282,-176.175
+588,Yaren,Yaren District,Nauru,Pacific/Nauru,-0.551,166.925
+589,Hagåtña,Hagatna,Guam,Pacific/Guam,13.476,144.749
+590,Brades,Saint Peter,Montserrat,America/Montserrat,16.792,-62.211
+591,Hamilton,Hamilton city,Bermuda,Atlantic/Bermuda,32.295,-64.783
+592,Kingston,,Norfolk Island,Pacific/Norfolk,-29.055,167.966
+593,Vatican City,,Vatican,Europe/Vatican,41.903,12.454
+594,Jamestown,Saint Helena,Saint Helena,Atlantic/St_Helena,-15.925,-5.718
+595,Alofi,,Niue,Pacific/Niue,-19.053,-169.92
+596,West Island,,Cocos Islands,Indian/Cocos,-12.157,96.823
+597,Liberpolis,County of Osijek-Baranja,Croatia,Europe/Zagreb,45.775,18.88
+598,Adamstown,,Pitcairn,Pacific/Pitcairn,-25.066,-130.101
+599,Port-aux-Français,Kerguelen,French Southern Territories,Indian/Kerguelen,-49.349,70.219
+600,Grytviken,,South Georgia and the South Sandwich Islands,Atlantic/South_Georgia,-54.281,-36.509
+601,Thomas Magena home,Kisii County,Kenya,Africa/Nairobi,-0.77,34.751
+602,Plymouth,Saint Anthony,Montserrat,America/Montserrat,16.706,-62.213
+603,Ngerulmud,Melekeok,Palau,Pacific/Palau,7.501,134.624
