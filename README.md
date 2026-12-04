@@ -14,6 +14,8 @@ Live at [comparetimes.com](https://comparetimes.com).
 | `og-image.png` | The image shown when the link is shared |
 | `apple-touch-icon.png` | The icon used when the page is added to a phone's home screen |
 | `CNAME` | Tells GitHub Pages to serve the site at comparetimes.com |
+| `sitemap.xml` | Lists the site's pages for Google and other search engines |
+| `robots.txt` | Lets search engines crawl the site and points them to the sitemap |
 
 ## Credits
 
